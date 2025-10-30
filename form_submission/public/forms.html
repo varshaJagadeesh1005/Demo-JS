@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    form{
+      margin: 75px;
+      background-color: bisque;
+      padding: 50px;
+    }
+    input{
+      margin: 15px;
+      
+    }
+    button {
+      width: 100%;
+      background-color: #06b6d4;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      color: #0f172a;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    button:hover {
+      background-color: #0891b2;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <h1>Forms page</h1>
+  <div class="form-container">
+    <h1>user Contact information</h1>
+    <form action="/submit-form" method="post">
+      <div class="inputs">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Enter your Full Name">
+      </div>
+      <div class="inputs">
+        <label for="phone">Phone Number:</label>
+        <input type="number" id="phone" name="phone" required placeholder="Enter your Phone Number">
+      </div>
+      <div class="inputs">
+        <label for="email">Email ID:</label>
+        <input type="email" id="email" name="email" required placeholder="Enter your Email ID">
+      </div>
+      <div class="inputs">
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"min="1" max="100" required placeholder="Enter your age">
+      </div>
+      <div class="inputs">
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+    <a href="/" class="home-link">Back to Home</a>
+  </div>
+</body>
+</html>
